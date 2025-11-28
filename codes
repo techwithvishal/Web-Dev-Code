@@ -1,0 +1,28 @@
+//1: Basic Callback//
+
+
+function greet(name, callback) {
+  console.log("Hello " + name);
+  callback();
+}
+
+function done() {
+  console.log("Callback function executed!");
+}
+
+greet("Vishal", done);
+
+
+2: Basic Promise
+
+
+let myPromise = new Promise((resolve, reject) => {
+  let success = true;
+
+  if (success) resolve("Promise resolved!");
+  else reject("Promise rejected!");
+});
+
+myPromise
+  .then(msg => console.log(msg))
+  .catch(err => console.log(err));
